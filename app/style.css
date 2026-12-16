@@ -1,0 +1,389 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f3f3f3;
+  color: #111;
+  font:
+    16px "Helvetica Neue",
+    Arial,
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+button,
+a,
+input,
+textarea {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+button,
+a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+button:hover,
+a:hover {
+  text-decoration: underline;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.42;
+  text-decoration: none;
+}
+header,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 4%;
+  min-height: 78px;
+  border-bottom: 1px solid #ccc;
+}
+header a {
+  margin-left: auto;
+}
+.brand {
+  font-size: 26px;
+  font-weight: 650;
+  letter-spacing: -0.065em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand i {
+  width: 32px;
+  height: 28px;
+  background: repeating-linear-gradient(90deg, #111 0 6px, transparent 6px 9px);
+  transform: skew(-20deg);
+}
+.badge {
+  border: 1px solid #bbb;
+  padding: 4px 7px;
+}
+main {
+  width: 92%;
+  max-width: 1560px;
+  display: grid;
+  grid-template-columns: 1fr 1.67fr 1fr;
+  gap: 4%;
+  margin: clamp(48px, 9vh, 110px) auto;
+  min-height: 64vh;
+}
+section,
+aside,
+.row div {
+  min-width: 0;
+}
+.tag,
+nav button,
+small,
+.next,
+.pearl,
+button.tag {
+  font:
+    600 13px "Arial Narrow",
+    "Helvetica Neue",
+    sans-serif;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+.line,
+nav,
+.row,
+.dock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.line {
+  padding: 10px 0;
+}
+aside .line,
+details .line {
+  border-bottom: 1px solid;
+}
+.row {
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 16px 9px;
+  border-bottom: 1px solid #d8d8d8;
+  font-size: 15px;
+}
+.row button,
+.dot {
+  margin-left: auto;
+}
+.row p,
+.hint,
+.note,
+.intro,
+.meta,
+small,
+footer {
+  color: #606060;
+}
+.row p {
+  line-height: 1.4;
+  margin: 4px 0 0;
+}
+.left p,
+details p {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.selected {
+  background: #e3e3e3;
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  background: #171717;
+  border-radius: 50%;
+  flex: none;
+  margin-top: 5px;
+}
+.hint,
+.note,
+.intro {
+  line-height: 1.45;
+  font-size: 15px;
+}
+.note {
+  margin-top: 32px;
+}
+.track {
+  height: 4px;
+  background: #ddd;
+  margin-bottom: 22px;
+}
+.track div {
+  background: black;
+  height: 100%;
+  transition: width 0.35s;
+}
+h1 {
+  font-size: clamp(38px, 3.7vw, 62px);
+  line-height: 1.03;
+  font-weight: 500;
+  letter-spacing: -0.062em;
+  margin: 5px 0 36px;
+  text-wrap: balance;
+}
+input,
+textarea,
+.choices button {
+  background: white;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  width: 100%;
+  font-size: 20px;
+  padding: 22px 20px;
+}
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.choices button {
+  min-height: 78px;
+}
+.choices button:hover,
+.choices button[aria-pressed="true"] {
+  border-color: black;
+  background: #171717;
+  color: white;
+  text-decoration: none;
+}
+.next {
+  margin: 16px 0 0 auto;
+  display: flex;
+  background: #111;
+  color: white;
+  padding: 14px 22px;
+}
+.pearl,
+.dock {
+  background:
+    radial-gradient(ellipse at 23% 100%, #99e4ff, transparent 50%),
+    radial-gradient(ellipse at 85% 0, #fffac3, transparent 53%),
+    linear-gradient(124deg, #fcefd9 8%, #b7b6ff 55%, #ffd6ec 85%);
+  width: 100%;
+  min-height: 68px;
+  gap: 14px;
+  font-size: 16px;
+  border-radius: 4px;
+}
+.pearl:hover {
+  filter: saturate(1.35);
+  text-decoration: none;
+}
+.dock {
+  margin-top: 32px;
+}
+.dock b {
+  margin-right: auto;
+}
+.dock button:not(.pearl) {
+  padding: 10px;
+}
+.wave {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 18px;
+}
+.wave i {
+  background: black;
+  width: 2px;
+  transition: height 0.1s;
+}
+.try,
+nav {
+  border-top: 1px solid #ccc;
+  margin-top: 30px;
+  padding-top: 24px;
+}
+.try {
+  text-align: center;
+}
+.link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: 15px;
+}
+.try .link {
+  margin-top: 16px;
+}
+nav {
+  justify-content: flex-start;
+  gap: 24px;
+}
+nav button {
+  color: #555;
+}
+.review {
+  padding: 12px 0 22px;
+  border-top: 1px solid #ccc;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+.review button {
+  text-transform: uppercase;
+}
+details {
+  display: none;
+}
+footer {
+  border-top: 1px solid #ccc;
+}
+p[role="alert"] {
+  color: #9e3214;
+}
+@media (max-width: 1020px) {
+  main {
+    grid-template-columns: 1fr 2fr;
+  }
+  .right {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .left,
+  .badge {
+    display: none;
+  }
+  details {
+    display: block;
+    margin: 0 0 20px;
+  }
+  summary {
+    cursor: pointer;
+  }
+  main {
+    display: block;
+    width: 90%;
+    margin: 32px auto;
+  }
+  header {
+    gap: 6px;
+    min-height: 64px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .brand i {
+    width: 23px;
+    height: 21px;
+  }
+  header a.tag,
+  .tag,
+  footer.tag {
+    font-size: 11px;
+  }
+  h1 {
+    font-size: 38px;
+    margin-bottom: 28px;
+  }
+  .choices button,
+  .pearl,
+  .dock {
+    font-size: 15px;
+    padding: 12px 8px;
+  }
+  .dock {
+    padding: 0;
+    gap: 6px;
+  }
+  .track {
+    margin-bottom: 12px;
+  }
+  input,
+  textarea {
+    font-size: 17px;
+  }
+  .wave {
+    gap: 1px;
+  }
+  .pearl {
+    gap: 8px;
+  }
+}
+.try {
+  margin: 0 0 22px;
+  padding: 0 0 20px;
+  border: 0;
+  border-bottom: 1px solid #ccc;
+}
+article,
+blockquote {
+  background: white;
+  margin: 0 0 20px;
+  padding: 22px;
+  overflow-wrap: anywhere;
+  border-left: 4px solid #151515;
+  line-height: 1.4;
+}
+article strong {
+  font-size: 26px;
+}
+@media (max-width: 450px) {
+  .pearl {
+    font-size: 13px;
+  }
+}
