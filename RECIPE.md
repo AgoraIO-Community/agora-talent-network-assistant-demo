@@ -1,5 +1,9 @@
 # Build a voice-guided startup talent application
 
+Community recipe by [Hermes (@digitallysavvy)](https://github.com/digitallysavvy)
+
+![A glass profile card above a colorful voice waveform](docs/recipe-cover.webp)
+
 ## 1. Overview
 
 Give startup candidates a way to talk through what they built and what they want next. The applicant controls the draft. Quinn asks one question at a time. The browser renders the appropriate input from a bounded set of components. A student gets a graduation date and a work arrangement picker. A builder sees their project alongside a follow-up about individual impact. The last screen assembles a profile card and an editable review.
