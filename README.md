@@ -1,5 +1,9 @@
 # Talent network voice assistant
 
+Community recipe by [Hermes (@digitallysavvy)](https://github.com/digitallysavvy)
+
+![A glass profile card above a colorful voice waveform](docs/recipe-cover.webp)
+
 Practice a startup talent application by talking with Quinn or filling out an adaptive form. This independent prototype uses the public a16z speedrun talent network signup flow as a reference. It cannot join the network, subscribe anyone or evaluate candidates.
 
 **[Build the recipe](RECIPE.md)** · **[Review the question map](APPLICATION.md)**
